@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodHub | Register</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff8a00,#ff5e62);
+    padding:30px;
+}
+
+.register-box{
+    width:500px;
+    max-width:95%;
+    background:#ffffff;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.35);
+}
+
+.logo{
+    text-align:center;
+    color:#ff8a00;
+    font-size:34px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.title{
+    text-align:center;
+    color:#333;
+    font-size:30px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.sub-title{
+    text-align:center;
+    color:#666;
+    font-size:16px;
+    margin-bottom:30px;
+}
+
+label{
+    display:block;
+    color:#333;
+    font-size:16px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:18px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border:2px solid #ff8a00;
+}
+
+textarea{
+    resize:none;
+    height:90px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#ff8a00;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff6b00;
+}
+
+.bottom{
+    margin-top:20px;
+    text-align:center;
+    color:#555;
+    font-size:15px;
+}
+
+.bottom a{
+    color:#ff8a00;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.bottom a:hover{
+    text-decoration:underline;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="register-box">
+
+<div class="logo">🍔 FoodHub</div>
+
+<div class="title">Create Account</div>
+
+<div class="sub-title">
+Sign up to start ordering your favourite food.
+</div>
+
+<form action="Register" method="post">
+
+<label>Full Name</label>
+<input type="text" name="name" placeholder="Enter your full name" required>
+
+<label>Email</label>
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<label>Password</label>
+<input type="password" name="password" placeholder="Enter your password" required>
+
+<label>Role</label>
+
+<select name="role" required>
+    <option value="">Choose Role</option>
+    <option value="Customer">Customer</option>
+    <option value="Restaurant Owner">Restaurant Owner</option>
+    <option value="Admin">Admin</option>
+</select>
+
+<label>Address</label>
+
+<textarea name="address" placeholder="Enter your address" required></textarea>
+
+<button type="submit">Create Account</button>
+
+<div class="bottom">
+Already have an account?
+<a href="Login.html">Sign In</a>
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FoodHub Profile</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background:#f5f5f5;
+}
+
+
+/* Navbar */
+
+.navbar{
+
+    background:#ff5200;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+.logo{
+
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+
+}
+
+
+.navbar a{
+
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:16px;
+
+}
+
+
+.navbar a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+
+/* Profile Card */
+
+
+.profile-container{
+
+    width:420px;
+    background:white;
+    margin:40px auto;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+.profile-img{
+
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid #ff5200;
+    object-fit:cover;
+
+}
+
+
+
+.profile-container h2{
+
+    margin-top:15px;
+    color:#333;
+
+}
+
+
+
+.profile-container p{
+
+    color:#777;
+    margin-top:8px;
+
+}
+
+
+
+/* Menu */
+
+
+.profile-menu{
+
+    margin-top:30px;
+    text-align:left;
+
+}
+
+
+.menu-item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10px;
+    border-bottom:1px solid #ddd;
+    cursor:pointer;
+
+}
+
+
+.menu-item:hover{
+
+    background:#fff3ed;
+
+}
+
+
+.left{
+
+    display:flex;
+    align-items:center;
+
+}
+
+
+.icon{
+
+    font-size:22px;
+    margin-right:15px;
+
+}
+
+
+.menu-item span{
+
+    color:#333;
+    font-size:16px;
+
+}
+
+
+
+/* Logout */
+
+
+.logout-btn{
+
+    margin-top:30px;
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#ff5200;
+    color:white;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+.logout-btn:hover{
+
+    background:#e64700;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+
+    <div class="logo">
+        FoodHub
+    </div>
+
+
+    <div>
+
+        
+        <a href="Restaurant.jsp">Restaurants</a>
+        <a href="cart.jsp">Cart</a>
+        <a href="profile.jsp">Profile</a>
+
+    </div>
+
+
+</div>
+
+
+
+<!-- Profile -->
+
+
+<div class="profile-container">
+
+
+    <img class="profile-img"
+    src="https://i.pravatar.cc/300"
+    alt="User Image">
+
+
+    <h2>
+        Lakshmi Prasanna
+    </h2>
+
+
+    <p>
+        lakshmi@gmail.com
+    </p>
+
+
+    <p>
+        +91 9876543210
+    </p>
+
+
+
+
+    <div class="profile-menu">
+
+
+        <div class="menu-item">
+
+            <div class="left">
+                <span class="icon">📦</span>
+                <span>My Orders</span>
+            </div>
+
+            <span>></span>
+
+        </div>
+
+
+
+        <div class="menu-item">
+
+            <div class="left">
+                <span class="icon">❤️</span>
+                <span>Favorite Restaurants</span>
+            </div>
+
+            <span>></span>
+
+        </div>
+
+
+
+
+        <div class="menu-item">
+
+            <div class="left">
+                <span class="icon">📍</span>
+                <span>Saved Address</span>
+            </div>
+
+            <span>></span>
+
+        </div>
+
+
+
+
+        <div class="menu-item">
+
+            <div class="left">
+                <span class="icon">💳</span>
+                <span>Payment Methods</span>
+            </div>
+
+            <span>></span>
+
+        </div>
+
+
+
+
+        <div class="menu-item">
+
+            <div class="left">
+                <span class="icon">⚙️</span>
+                <span>Settings</span>
+            </div>
+
+            <span>></span>
+
+        </div>
+
+
+    </div>
+
+
+
+    <form action="logout" method="get">
+
+        <button class="logout-btn">
+            Logout
+        </button>
+
+    </form>
+
+
+</div>
+
+
+
+</body>
+
+</html>

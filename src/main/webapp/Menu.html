@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodHub Menu</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#181824;
+}
+
+/* Navbar */
+
+.navbar{
+    width:100%;
+    background:#202030;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:#ff9800;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:white;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    font-size:17px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ff9800;
+}
+
+/* Header */
+
+.header{
+    background:linear-gradient(90deg,#ff9800,#ff5252);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.header h1{
+    font-size:42px;
+}
+
+.header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Menu */
+
+.container{
+    width:90%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#24243b;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.4);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.content{
+    padding:18px;
+}
+
+.content h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+.category{
+    color:#ff9800;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.description{
+    color:#d6d6d6;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.price{
+    color:#00e676;
+    font-size:22px;
+    font-weight:bold;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#3949ab;
+    color:white;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#283593;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+Food<span>Hub</span>
+</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">Restaurants</a>
+<a href="#">Cart</a>
+<a href="#">Profile</a>
+<a href="#">Login</a>
+</div>
+
+</nav>
+
+<div class="header">
+
+<h1>Restaurant Menu</h1>
+
+<p>Fresh • Delicious • Fast Delivery</p>
+
+</div>
+
+<div class="container">
+
+<div class="card">
+<img src="images/biryani.jpg">
+<div class="content">
+<h2>Biryani</h2>
+<p class="category">Main Course</p>
+<p class="description">Spicy Chicken Biryani served with raita.</p>
+<div class="bottom">
+<span class="price">₹250</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/Ambur Biryani.jpg">
+<div class="content">
+<h2>Ambur Biryani</h2>
+<p class="category">Main Course</p>
+<p class="description">Traditional Ambur Chicken Biryani.</p>
+<div class="bottom">
+<span class="price">₹150</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/Chicken Fried Rice.jpg">
+<div class="content">
+<h2>Chicken Fried Rice</h2>
+<p class="category">Main Course</p>
+<p class="description">Delicious fried rice with chicken.</p>
+<div class="bottom">
+<span class="price">₹180</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/Veg NoodlesMenu.jpg">
+<div class="content">
+<h2>Veg Noodles</h2>
+<p class="category">Main Course</p>
+<p class="description">Chinese style Hakka Veg Noodles.</p>
+<div class="bottom">
+<span class="price">₹120</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/Paneer Butter Masala.jpg">
+<div class="content">
+<h2>Paneer Butter Masala</h2>
+<p class="category">Main Course</p>
+<p class="description">Creamy Paneer Butter Masala.</p>
+<div class="bottom">
+<span class="price">₹220</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/Butter Naan.jpg">
+<div class="content">
+<h2>Butter Naan</h2>
+<p class="category">Bread</p>
+<p class="description">Soft Butter Naan.</p>
+<div class="bottom">
+<span class="price">₹40</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/Tandoori Chicken.jpg">
+<div class="content">
+<h2>Tandoori Chicken</h2>
+<p class="category">Starter</p>
+<p class="description">Roasted Tandoori Chicken.</p>
+<div class="bottom">
+<span class="price">₹320</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/Chicken 65.jpg">
+<div class="content">
+<h2>Chicken 65</h2>
+<p class="category">Starter</p>
+<p class="description">Spicy Chicken 65.</p>
+<div class="bottom">
+<span class="price">₹250</span>
+</div>
+<button>Add to Cart</button>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
